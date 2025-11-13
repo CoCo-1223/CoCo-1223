@@ -17,8 +17,8 @@ chaeeungim04@gmail.com
 ---
 
 ### Experiences <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Memo.png" alt="Memo" width="25" height="25" />
-- (2025.03 - )KITRI - WhiteHat School 3th 교육생 
-- (2025.03 - )NSR - 윤리적 해커 양성과정 6th
+- (2025.03 - 2025.09)KITRI - WhiteHat School 3th 교육생 
+- (2025.03 - 2025.08)NSR - 윤리적 해커 양성과정 6th
   
 ---
 
