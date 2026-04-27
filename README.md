@@ -41,4 +41,4 @@ chaeeungim04@gmail.com
 <br>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CoCo-1223" alt="Stats Card" />
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=CoCo=1223&label=Profile%20views&color=0e75b6&style=flat" alt="CoCo-1223" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=coco&label=Profile%20views&color=0e75b6&style=flat" alt="coco" /> </p>
