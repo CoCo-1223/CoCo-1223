@@ -7,12 +7,12 @@
 </p>
 
 ### about-me
-<pre>
+
 - 🌱 Studying Computer Science (minor in Security Consulting) at Chungbuk National University
 - 🔭 Interested in Artificial Intelligence, Security Automation, and Cloud Security
 - 🔬 Researching a provenance-based autonomous response agent for zero-trust cloud environments at CNS Lab
 - 🎯 Aspiring to become a Security Researcher
-</pre>
+
 
 
 ---
