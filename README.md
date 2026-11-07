@@ -2,13 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE066,100:FAB005&height=180&section=header&text=Chaeeun%20Kim&fontSize=42&fontColor=0d1117&fontAlignY=38&desc=AI%20for%20Security%20%7C%20Security%20Researcher&descAlignY=58&descSize=16" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Baby%20Chick.png" width="120" alt="chick" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/216654141-4aa6ba4c-aa36-481a-bb65-56ee85d87de3.gif" width="400" />
-</p>
 
 ### about-me
 
