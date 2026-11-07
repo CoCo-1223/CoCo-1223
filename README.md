@@ -1,8 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1D9E75&height=180&section=header&text=Chaeeun%20Kim&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20for%20Security%20%7C%20Security%20Researcher&descAlignY=58&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE066,100:FAB005&height=180&section=header&text=Chaeeun%20Kim&fontSize=42&fontColor=0d1117&fontAlignY=38&desc=AI%20for%20Security%20%7C%20Security%20Researcher&descAlignY=58&descSize=16" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Front-Facing%20Baby%20Chick.png" width="120" alt="chick" />
+</p>
 
+<p align="center">
+  <a href="mailto:chaeeungim04@gmail.com"><img src="https://img.shields.io/badge/quack%20me-chaeeungim04%40gmail.com-1D9E75?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://discordapp.com/users/co_co__" target="_blank"><img src="https://img.shields.io/badge/Discord-1D9E75?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/216654141-4aa6ba4c-aa36-481a-bb65-56ee85d87de3.gif" width="400" />
 </p>
@@ -51,6 +58,7 @@
 | 2025.09 – 2026.02 | 🧪 Chungbuk National Univ. **DAI Lab** Research Intern |
 | 2025.03 – 2025.09 | 🛡️ KITRI **WhiteHat School** 3rd |
 | 2025.03 – 2025.08 | 🛡️ CSTEC **Ethical Hacker Training Program** 6th |
+| 2024 – now | 🚩 CBNU security club **CERT** (officer → advisor) |
 
 ### awards & certifications 🏆
 
@@ -59,4 +67,6 @@
 
 ---
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D9E75,100:0d1117&height=100&section=footer" />
+</p>
