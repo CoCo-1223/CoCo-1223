@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="mailto:chaeeungim04@gmail.com"><img src="https://img.shields.io/badge/quack%20me-chaeeungim04%40gmail.com-1D9E75?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://discordapp.com/users/co_co__" target="_blank"><img src="https://img.shields.io/badge/Discord-1D9E75?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-</p>
-<p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/216654141-4aa6ba4c-aa36-481a-bb65-56ee85d87de3.gif" width="400" />
 </p>
 
@@ -58,7 +54,6 @@
 | 2025.09 – 2026.02 | 🧪 Chungbuk National Univ. **DAI Lab** Research Intern |
 | 2025.03 – 2025.09 | 🛡️ KITRI **WhiteHat School** 3rd |
 | 2025.03 – 2025.08 | 🛡️ CSTEC **Ethical Hacker Training Program** 6th |
-| 2024 – now | 🚩 CBNU security club **CERT** (officer → advisor) |
 
 ### awards & certifications 🏆
 
@@ -66,7 +61,3 @@
 - 🪪 Network Administrator Level 2 (ICQA), 2025.12
 
 ---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D9E75,100:0d1117&height=100&section=footer" />
-</p>
