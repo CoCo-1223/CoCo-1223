@@ -57,6 +57,6 @@
 
 <p align="center">
   <a href="https://www.gitanimals.org/?utm_source=github&utm_medium=readme&utm_campaign=xmas_2026">
-    <img src="https://render.gitanimals.org/lines/CoCo-1223?pet-id=925487863896822232" width="1000" height="120" alt="gitanimals" />
+    <img src="https://render.gitanimals.org/farms/CoCo-1223" alt="gitanimals farm" />
   </a>
 </p>
